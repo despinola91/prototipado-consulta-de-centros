@@ -68,7 +68,7 @@ input:focus, select:focus {
   align-items: flex-end;
   gap: 8px;
 }
-.btn {
+.btn { /* estilo para todos los botones */
   border: 1px solid var(--border);
   background: #0e1420;
   color: var(--text);
@@ -76,6 +76,21 @@ input:focus, select:focus {
   border-radius: 10px;
   cursor: pointer;
 }
+.btnUbicacion {/* Estilo personalizado del boton de ubicacion  */
+  border: 1px solid var(--border);
+  background: #0e1420;
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  
+}
+
+
+
 .btn.primary {
   background: var(--primary);
   border-color: var(--primary);
